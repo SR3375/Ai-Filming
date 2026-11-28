@@ -132,12 +132,12 @@ project/
 ## 模型列表
 
 **Cloud（云端部署）**
-- **claude sonnet 5.5**
-- **deepseek flash 4.1**
+- **claude sonnet （（@news）：导演、编剧，兼配乐选曲） 5.5**
+- **deepseek flash 4.1（(@default-cloud)——技术与剪辑自动化（主），兼视觉与调色、配乐节奏验证、审片硬指标工具）**
 
 **Device（端侧部署）**
-- **claude sonnet 5.5**
-- **gpt-6.2-sol**
+- **claude sonnet 5.5（(@task)——摄影指导/审片）**
+- **gpt-6.2-sol (（@default-this-device）——执行制片/协调）**
 ---
 
 *状态：项目构想与初步执行方案；尚未验证 Hermes Agent 具体功能，也尚未完成拍摄。*
