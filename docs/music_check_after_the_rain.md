@@ -73,3 +73,17 @@ CC BY 3.0，免费商用（含变现），必须署名。视频说明需含：
     https://creativecommons.org/licenses/by/3.0/deed.en_US
 
 不想署名需购买授权。**待用户决定**：署名还是付费。
+
+## 六、试听文件（给用户判断用）
+
+不要只看数字决定 —— 检测只能证明「前 3 秒比后面轻、11 秒处在推进」，
+证明不了它听起来是否贴「克制、凝视」的风格。请先听再决定授权方式。
+
+- `assets/rain_window_15s.mp3` —— 从 0.30 秒起截的 15 秒，结尾 0.8 秒淡出，响度 -15 LUFS
+  https://raw.githubusercontent.com/SR3375/Ai-Filming/main/assets/rain_window_15s.mp3
+- `assets/rain_window_15s_marked.mp3` —— 同一条，在 3.05 秒和 11.00 秒各加一个短提示音，
+  用来确认两个切点落在什么位置
+  https://raw.githubusercontent.com/SR3375/Ai-Filming/main/assets/rain_window_15s_marked.mp3
+
+两个文件都是 CBR 192kbps、15.000 秒、362,062 字节。
+
