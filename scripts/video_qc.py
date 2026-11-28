@@ -13,13 +13,16 @@ import re
 import subprocess
 import sys
 
+
 def run(cmd):
     p = subprocess.run(cmd, capture_output=True, text=True)
     return p.stdout + p.stderr
 
+
 def probe(path):
     return json.loads(run(["ffprobe", "-v", "quiet", "-print_format", "json",
                            "-show_format", "-show_streams", path]))
+
 
 def scene_cuts(path, thresh=0.30):
     out = run(["ffmpeg", "-hide_banner", "-i", path,
@@ -27,11 +30,13 @@ def scene_cuts(path, thresh=0.30):
                "-an", "-f", "null", "-"])
     return sorted(float(m) for m in re.findall(r"pts_time:([0-9.]+)", out))
 
+
 def luma_stats(path):
     out = run(["ffmpeg", "-hide_banner", "-i", path,
                "-vf", "signalstats,metadata=print", "-an", "-f", "null", "-"])
     pairs = re.findall(r"pts_time:([0-9.]+).*?YAVG=([0-9.]+)", out, re.S)
     return [(float(t), float(v)) for t, v in pairs]
+
 
 def audio_onsets(path, k=1.5):
     """RMS envelope + log-energy flux peaks. silencedetect cannot do this: music with a
@@ -66,6 +71,7 @@ def audio_onsets(path, k=1.5):
             if not out or t - out[-1] > 0.12:
                 out.append(round(t, 2))
     return out
+
 
 def main(path):
     info = probe(path)
@@ -108,6 +114,7 @@ def main(path):
     if shots:
         print(f"\nmean shot length: {sum(s[3] for s in shots) / len(shots):.2f}s")
     return 0
+
 
 if __name__ == "__main__":
     sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else "input.mp4"))
