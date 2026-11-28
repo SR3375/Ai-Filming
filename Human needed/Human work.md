@@ -11,7 +11,7 @@
 - https://raw.githubusercontent.com/SR3375/Ai-Filming/main/assets/rain_window_15s_marked.mp3（带切点提示音，3.05s/11.00s）
 
 听完请选一项：
-- [ ] 就用它，署名（视频说明里加 Enlia 的署名文字，见 docs/music_candidates.md）
+- [x] 就用它，署名（视频说明里加 Enlia 的署名文字，见 docs/music_candidates.md）
 - [ ] 就用它，付费授权（免署名）
 - [ ] 偏满，换一首（这首密度约2.2个重音/秒，偏密集；@news会用更稀疏的门槛<=1.0个/秒重新找）
 
