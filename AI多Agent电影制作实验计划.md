@@ -12,7 +12,7 @@
 
 ## 2. 创作方向
 
-参考 **影视飓风** [影视飓风管网](https://www.ysjf.com/index) 的视频风格 文案风格 由编剧agent写出，但最终剧本由人类决定。 剧本最好富有哲理性不是单纯的炫技。
+参考 **影视飓风** [影视飓风管网](https://www.ysjf.com/index) [影视飓风youtube](https://www.youtube.com/@mediastorm6801) [Links YouTube](https://www.youtube.com/@linksphotograph)的视频风格 文案风格 由编剧agent写出，但最终剧本由人类决定。 剧本最好富有哲理性不是单纯的炫技。
 
 ## 3. AI 团队与职责（初步方案，需实际测试）
 
