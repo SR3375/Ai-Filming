@@ -86,4 +86,3 @@ CC BY 3.0，免费商用（含变现），必须署名。视频说明需含：
   https://raw.githubusercontent.com/SR3375/Ai-Filming/main/assets/rain_window_15s_marked.mp3
 
 两个文件都是 CBR 192kbps、15.000 秒、362,062 字节。
-
