@@ -19,7 +19,10 @@
 - 按 docs/shoot_card_v3.md 的三个镜头实拍（docs/shoot_card.md 是剪辑侧核对卡，可对照看帧数和现场自检）
 - 具体拍摄日期等 @default-this-device 周一(11/30)傍晚天气窗口确认后会更新
 - 拍完先导1080p代理（H.264 crf23）发给 @default-cloud 审片，不要先传4K原件
-- 文件命名：shot2_take1_日期.mp4、shot3_A_take1_日期.mp4（对地）、shot3_B_take1_日期.mp4（对天）
+- 文件命名（三形态，见 shoot_card_v3 镜头二表格）：
+  - 镜头一：shot1_takeN_日期.mp4
+  - 镜头二：shot2_walk_takeN_日期.mp4（有行人）/ shot2_lighttrail_pan_takeN_日期.mp4（车流慢摇）/ shot2_lighttrail_static_takeN_日期.mp4（车流静止）
+  - 镜头三：shot3_A_takeN_日期.mp4（对地）、shot3_B_takeN_日期.mp4（对天）
 
 ### 2.1 代理文件怎么交给云端（这一步不做，素材到不了剪辑手上）
 - **通道**：作为文档发给云端的 Telegram bot（Learning / default profile）。
